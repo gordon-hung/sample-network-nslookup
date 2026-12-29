@@ -1,6 +1,6 @@
-﻿# ghlearning-network-nslookup-sample
+﻿# sample-network-nslookup
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-nslookup-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-nslookup-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-nslookup-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-nslookup-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-nslookup-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-nslookup) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-nslookup/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-nslookup)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -24,8 +24,8 @@ nslookup google.com
 
 | Project | Responsibility |
 |---|---|
-| `NsLookupSample` | Web API. `NslookupController` queries DNS through `ILookupClient`; `InfoController` returns host information. |
-| `NsLookupSample.UnitTest` | Unit tests for the controllers. DNS answers are faked with NSubstitute, so no network access is needed. |
+| `SampleNsLookup` | Web API. `NslookupController` queries DNS through `ILookupClient`; `InfoController` returns host information. |
+| `SampleNsLookup.UnitTest` | Unit tests for the controllers. DNS answers are faked with NSubstitute, so no network access is needed. |
 
 ## API
 
@@ -43,10 +43,10 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download).
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project NsLookupSample
+dotnet run --project SampleNsLookup
 ```
 
-Open `/swagger` to try the API, or use `NsLookupSample/NsLookupSample.http`.
+Open `/swagger` to try the API, or use `SampleNsLookup/SampleNsLookup.http`.
 
 ## For AI agents
 

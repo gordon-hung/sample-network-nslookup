@@ -1,6 +1,6 @@
-﻿# ghlearning-network-nslookup-sample
+﻿# sample-network-nslookup
 
-[![.NET](https://github.com/gordon-hung/ghlearning-network-nslookup-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-network-nslookup-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-network-nslookup-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-network-nslookup-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-network-nslookup-sample)
+[![.NET](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-nslookup) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-nslookup/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-nslookup)
 
 [English](README.md) | **繁體中文**
 
@@ -24,8 +24,8 @@ nslookup google.com
 
 | 專案 | 職責 |
 |---|---|
-| `NsLookupSample` | Web API。`NslookupController` 透過 `ILookupClient` 查詢 DNS；`InfoController` 回傳主機資訊。 |
-| `NsLookupSample.UnitTest` | Controller 的單元測試。DNS 回應以 NSubstitute 模擬，不需要網路連線。 |
+| `SampleNsLookup` | Web API。`NslookupController` 透過 `ILookupClient` 查詢 DNS；`InfoController` 回傳主機資訊。 |
+| `SampleNsLookup.UnitTest` | Controller 的單元測試。DNS 回應以 NSubstitute 模擬，不需要網路連線。 |
 
 ## API
 
@@ -43,10 +43,10 @@ nslookup google.com
 dotnet restore
 dotnet build
 dotnet test
-dotnet run --project NsLookupSample
+dotnet run --project SampleNsLookup
 ```
 
-開啟 `/swagger` 試用 API，或使用 `NsLookupSample/NsLookupSample.http`。
+開啟 `/swagger` 試用 API，或使用 `SampleNsLookup/SampleNsLookup.http`。
 
 ## 給 AI 代理
 

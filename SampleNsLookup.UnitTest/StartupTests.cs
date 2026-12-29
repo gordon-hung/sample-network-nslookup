@@ -5,7 +5,7 @@ using DnsClient.Protocol;
 using Microsoft.Extensions.DependencyInjection;
 using NSubstitute;
 
-namespace NsLookupSample.UnitTest;
+namespace SampleNsLookup.UnitTest;
 
 public class StartupTests
 {

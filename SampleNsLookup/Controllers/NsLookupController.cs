@@ -2,7 +2,7 @@
 
 using Microsoft.AspNetCore.Mvc;
 
-namespace NsLookupSample.Controllers;
+namespace SampleNsLookup.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]

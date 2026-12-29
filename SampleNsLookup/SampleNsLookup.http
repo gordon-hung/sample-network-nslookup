@@ -1,0 +1,11 @@
+@SampleNsLookup_HostAddress = http://localhost:5166
+
+GET {{SampleNsLookup_HostAddress}}/api/info
+Accept: application/json
+
+###
+
+GET {{SampleNsLookup_HostAddress}}/api/nslookup/google.com?queryType=A
+Accept: application/json
+
+###

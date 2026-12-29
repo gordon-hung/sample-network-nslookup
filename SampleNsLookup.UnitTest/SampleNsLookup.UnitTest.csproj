@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\NsLookupSample\NsLookupSample.csproj" />
+    <ProjectReference Include="..\SampleNsLookup\SampleNsLookup.csproj" />
   </ItemGroup>
 
 </Project>

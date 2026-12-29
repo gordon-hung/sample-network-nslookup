@@ -8,9 +8,9 @@ using Microsoft.AspNetCore.Mvc;
 
 using NSubstitute;
 
-using NsLookupSample.Controllers;
+using SampleNsLookup.Controllers;
 
-namespace NsLookupSample.UnitTest.Controllers;
+namespace SampleNsLookup.UnitTest.Controllers;
 
 public class NslookupControllerTests
 {

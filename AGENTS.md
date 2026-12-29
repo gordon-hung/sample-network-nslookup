@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-network-nslookup-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-network-nslookup**.
 
 ## Read the README first
 
@@ -15,12 +15,12 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-network-nslookup-sample`
-- Solution: `NsLookupSample.sln`
+- GitHub: `gordon-hung/sample-network-nslookup`
+- Solution: `SampleNsLookup.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Projects:
-  - `NsLookupSample.UnitTest/NsLookupSample.UnitTest.csproj` (tests)
-  - `NsLookupSample/NsLookupSample.csproj` (web)
+  - `SampleNsLookup.UnitTest/SampleNsLookup.UnitTest.csproj` (tests)
+  - `SampleNsLookup/SampleNsLookup.csproj` (web)
 
 ## Build and test
 
