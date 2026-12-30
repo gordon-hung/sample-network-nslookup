@@ -1,6 +1,6 @@
 ﻿# sample-network-nslookup
 
-[![.NET](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-network-nslookup) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-nslookup/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-nslookup)
+[![.NET](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-network-nslookup/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-network-nslookup) [![codecov](https://codecov.io/gh/gordon-hung/sample-network-nslookup/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-network-nslookup)
 
 **English** | [繁體中文](README.zh-TW.md)
 
