@@ -23,7 +23,7 @@ public class NslookupController : ControllerBase
 	{
 		var result = await lookupClient.QueryAsync(
 			query: domain,
-			queryType: (QueryType)Enum.Parse(typeof(QueryType), queryType),
+			queryType: Enum.Parse<QueryType>(queryType),
 			cancellationToken: HttpContext.RequestAborted)
 			.ConfigureAwait(false);
 		// Return every answer record (A, AAAA, MX, CNAME, TXT, ...), not just A records, so non-A queries work.
